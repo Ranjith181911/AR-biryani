@@ -1,0 +1,81 @@
+/* .food-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .add-to-cart-btn {
+    padding: 8px 16px;
+    background-color: #ff6347;
+    color: white;
+    border: none;
+    border-radius: 5px;
+   
+    opacity: 0.7;
+  }
+
+  .food-card:hover .add-to-cart-btn {
+    transform: scale(1);
+    opacity: 1;
+  } */
+
+
+
+  .card:hover {
+    background-color: #f0f0f0;
+  }
+
+  .card:hover .overlay {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .add-to-cart-btn {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+
+  .card:hover .add-to-cart-btn {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  /* body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  } */
+
+
+  .navbar {
+    background-color: rgba(126, 110, 110, 0.6) !important; /* semi-transparent black */
+    backdrop-filter: blur(4px); /* optional blur for modern glass look */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* soft bottom border */
+  }  
+
+  .navbar .nav-link {
+    color: white !important;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navbar .nav-link:hover,
+  .navbar .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white !important;
+  }
+
+
+@media only screen and (min-width:320px) and (max-width:768px){
+  .navbar .navbar-brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}}
+ 
+  
+ 
+  
+
+ 
+  

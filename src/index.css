@@ -1,0 +1,122 @@
+/* Background video styling */
+#bgVideo {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+
+.video {
+  height: 100vh;
+  /* overflow: hidden; */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay-content {
+  position: relative;
+  z-index: 1;
+}
+  
+
+.category-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.category-slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 1rem;
+  scrollbar-width: none;
+}
+
+.category-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.category-card {
+  flex: 0 0 auto;
+  width: 170px;
+  scroll-snap-align: start;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 🆕 Arrow overlay style */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  /* background: rgba(0, 0, 0, 0.4); */
+  border: none;
+  color: rgb(0, 0, 0);
+  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+
+
+
+.booking-container {
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-label{
+    text-align: end;
+}
+/* .form-bg{
+  background-image: url('/photos/form-bg.jpeg');
+  background-repeat:no-repeat ;
+  opacity: 0.5;
+} */
+.footer-heading {
+  display: inline-block;
+  border-bottom: 1px solid white;
+  padding-bottom: 5px;
+}
+
+.footer{
+  background-color: 	#bfa980;
+  color: white;
+  padding: 40px 0;
+  /* #581845 */
+}
+
+
+  
+  
